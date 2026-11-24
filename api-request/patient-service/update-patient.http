@@ -1,0 +1,14 @@
+### PUT request to Patient detail change
+PUT http://localhost:8080/patient/223e4567-e89b-12d3-a456-426614174014
+Content-Type: application/json
+
+{
+  "name": "potato",
+  "email": "potato_!@yopmail.com",
+  "address": "123 main street",
+  "dateOfBirth": "1998-06-15"
+}
+
+###
+
+###
