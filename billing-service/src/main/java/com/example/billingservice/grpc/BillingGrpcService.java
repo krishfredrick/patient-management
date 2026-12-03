@@ -27,6 +27,7 @@ public class BillingGrpcService extends BillingServiceGrpc.BillingServiceImplBas
 
         log.info("BEFORE onNext");
         responseObserver.onNext(response);
+        log.info(response.toString());
 
         log.info("BEFORE onCompleted");
         responseObserver.onCompleted();

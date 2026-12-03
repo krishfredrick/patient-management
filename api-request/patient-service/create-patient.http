@@ -1,10 +1,10 @@
 ### POST request to create patient
-POST http://localhost:8080/patient
+POST http://localhost:8081/patient
 Content-Type: application/json
 
 {
-    "name": "potato",
-    "email": "potato_2@yopmail.com",
+    "name": "potato billing account with Kafka",
+    "email": "potato_kf-2@yopmail.com",
     "address": "123 main street",
     "dateOfBirth": "1998-06-29",
     "registeredDate": "2016-04-14"

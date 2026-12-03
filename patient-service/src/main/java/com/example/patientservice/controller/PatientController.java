@@ -3,6 +3,7 @@ package com.example.patientservice.controller;
 import com.example.patientservice.dto.PatientRequestDTO;
 import com.example.patientservice.dto.PatientResponseDTO;
 import com.example.patientservice.dto.validator.CreatePatientValidationGroup;
+import com.example.patientservice.grpc.BillingServiceGrpcClient;
 import com.example.patientservice.service.PatientService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
@@ -20,7 +21,6 @@ import java.util.UUID;
 @Tag( name = "Patient", description = "Api for managing patient")
 public class PatientController {
     private final PatientService patientService;
-
 
     public PatientController(PatientService patientService, Validator validator) {
         this.patientService = patientService;
