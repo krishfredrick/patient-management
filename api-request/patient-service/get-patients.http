@@ -2,6 +2,6 @@
 #GET https://examples.http-client.intellij.net/get
 #    ?generated-in=IntelliJ IDEA
 
-GET http://localhost:8081/patient
+GET http://localhost:8004/api/patient
 
 ###
